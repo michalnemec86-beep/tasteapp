@@ -1142,7 +1142,7 @@ body:has(.taste-stats-concept) {
    AutoLogoFrame padding otherwise leaves a visible dark ring around it.
    Keep the gold outline and all other brewery logos unchanged. */
 :is(.taste-stats-concept, .taste-ranking-modal-panel)
-  .taste-auto-logo-frame:has(> img[src*="/images/olvi-logo-padded"]) {
+  .taste-brewery-logo-frame.taste-auto-logo-frame.taste-white-canvas-logo:not([data-logo-normalized]) {
   background: #fff !important;
   padding: 0 !important;
 }
